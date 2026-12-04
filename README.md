@@ -1,52 +1,59 @@
-﻿# NOVA System Suite
+﻿<div align="center">
 
-**A Windows system utility built to make monitoring and managing your PC simpler.**
+<img src="assets/nova-logo.png" width="120" alt="NOVA Logo">
 
-NOVA is a lightweight Windows desktop application that brings system information, performance monitoring, gaming tools, and maintenance utilities together in one interface.
+# NOVA System Suite
+
+**Your PC. Under control.**
+
+A lightweight Windows system monitoring and optimization suite.
+
+[Download NOVA v1.0.0](https://github.com/zdev-cpu/NOVA/releases/latest)
+
+</div>
+
+---
+
+## About
+
+NOVA is a Windows desktop utility designed to bring system monitoring, performance tools, gaming utilities and system management into one clean interface.
 
 ## Features
 
-- **Dashboard** — Overview of your system and its current status.
+- **Dashboard** — Overview of your system.
 - **Performance** — Monitor CPU and memory usage.
-- **Processes** — View and manage running processes.
-- **Hardware** — Inspect available hardware information.
-- **Gaming** — Gaming-focused monitoring and utilities.
-- **Storage** — Review your drives and available space.
-- **Startup** — Manage applications that launch with Windows.
-- **Network** — View network information and activity.
-- **Installed Apps** — Browse installed applications.
-- **Cleanup** — Access system cleanup tools.
-- **Windows Tools** — Convenient access to useful Windows utilities.
-- **System Report** — View and generate system information reports.
+- **Processes** — View running processes.
+- **Hardware** — Inspect system hardware information.
+- **Gaming** — Gaming-focused system tools.
+- **Storage** — View disk usage and capacity.
+- **Startup** — Manage startup applications.
+- **Network** — Monitor network activity.
+- **Installed Apps** — View installed software.
+- **Cleanup** — System cleanup tools.
+- **Windows Tools** — Access useful Windows utilities.
+- **System Report** — Review system information.
+
+## Download
+
+Download the portable ZIP from the [latest GitHub Release](https://github.com/zdev-cpu/NOVA/releases/latest).
+
+1. Download `NOVA-v1.0.0-Portable.zip`.
+2. Extract the ZIP.
+3. Run `NOVA.exe`.
 
 ## Requirements
 
 - Windows 10 or Windows 11
 - .NET Framework 4.8 or later
 
-## Installation
+## License
 
-NOVA Portable does not require a traditional installer.
+NOVA is proprietary software. See [LICENSE](LICENSE) for terms.
 
-1. Download `NOVA-v1.0.0-Portable.zip`.
-2. Extract the ZIP file to a folder.
-3. Open the extracted folder.
-4. Run `NOVA.exe`.
+---
 
-## Usage
+<div align="center">
 
-Launch NOVA.exe to open the application. Use the navigation panel to access the different system tools and monitoring pages.
+**Made by Zenix**
 
-Some features may require administrator permissions depending on the Windows operation being performed.
-
-## Release
-
-**Current version:** 1.0.0  
-**Release type:** Portable  
-**Platform:** Windows
-
-## Project
-
-NOVA is an independently developed project.
-
-**Made by Zenix.**
+</div>
