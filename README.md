@@ -4,8 +4,6 @@
 
 # NOVA System Suite
 
-**Your PC. Under control.**
-
 A lightweight Windows system monitoring and optimization suite.
 
 [Download NOVA v1.0.0](https://github.com/zdev-cpu/NOVA/releases/latest)
