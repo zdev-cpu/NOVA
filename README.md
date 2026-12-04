@@ -55,3 +55,14 @@ NOVA is proprietary software. See [LICENSE](LICENSE) for terms.
 **Made by Zenix**
 
 </div>
+
+## Screenshots
+
+### Dashboard
+![NOVA Dashboard](assets/screenshots/dashboard.png)
+
+### Gaming
+![NOVA Gaming](assets/screenshots/gaming.png)
+
+### Performance
+![NOVA Performance](assets/screenshots/performance.png)
